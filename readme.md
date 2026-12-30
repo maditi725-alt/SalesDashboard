@@ -8,7 +8,7 @@ An interactive **Management Information System (MIS) and Retail Sales Analytics 
 
 ## 📊 Dashboard Preview
 
-![Retail Sales & Business Performance Dashboard](assets/dashboard_preview.png)
+![Retail Sales & Business Performance Dashboard](dashboard_preview.png)
 
 ---
 
